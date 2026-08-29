@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projets | Yann Jordy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/projects.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">YJ.</div>
+        <button class="hamburger" id="hamburger">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="apropos.html">À propos</a></li>
+            <li><a href="competences.html">Compétences</a></li>
+            <li><a href="projects.html" class="active">Projets</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="background bg-projects"></div>
+
+    <div class="main-container">
+        <div class="page-title">
+            <div class="subtitle">Portfolio</div>
+            <div class="divider"></div>
+            <h1>Mes Projets</h1>
+        </div>
+
+        <!-- SLIDER APPS -->
+        <div class="slider-section no-bg">
+            <div class="section-header">
+                <span class="section-tag">Applications</span>
+                <h2 class="section-title">Apps & Plateformes</h2>
+            </div>
+            <div class="slider-container">
+                <button class="slider-btn prev" onclick="slidePrev('apps')">
+                    <svg viewBox="0 0 24 24" fill="#fff"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg>
+                </button>
+                <div class="slider-track" id="slider-apps"></div>
+                <button class="slider-btn next" onclick="slideNext('apps')">
+                    <svg viewBox="0 0 24 24" fill="#fff"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- SLIDER WEB -->
+        <div class="slider-section no-bg">
+            <div class="section-header">
+                <span class="section-tag">Sites Web</span>
+                <h2 class="section-title">Sites & E-Commerce</h2>
+            </div>
+            <div class="slider-container">
+                <button class="slider-btn prev" onclick="slidePrev('web')">
+                    <svg viewBox="0 0 24 24" fill="#fff"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg>
+                </button>
+                <div class="slider-track" id="slider-web"></div>
+                <button class="slider-btn next" onclick="slideNext('web')">
+                    <svg viewBox="0 0 24 24" fill="#fff"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- SLIDER TOOLS -->
+        <div class="slider-section no-bg">
+            <div class="section-header">
+                <span class="section-tag">Autres</span>
+                <h2 class="section-title">Tools & Config</h2>
+            </div>
+            <div class="slider-container">
+                <button class="slider-btn prev" onclick="slidePrev('tools')">
+                    <svg viewBox="0 0 24 24" fill="#fff"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg>
+                </button>
+                <div class="slider-track" id="slider-tools"></div>
+                <button class="slider-btn next" onclick="slideNext('tools')">
+                    <svg viewBox="0 0 24 24" fill="#fff"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div class="scroll-to-top" id="scrollTopBtn">
+        <svg viewBox="0 0 24 24" fill="#fff"><path d="M7.41 15.41L12 10.83l4.59 4.58L18 14l-6-6-6 6z"/></svg>
+    </div>
+
+    <script src="js/projects.js"></script>
+</body>
+</html>

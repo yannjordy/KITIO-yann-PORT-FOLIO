@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Competences | Yann Jordy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/projects.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">YJ.</div>
+        <button class="hamburger" id="hamburger">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="apropos.html">A propos</a></li>
+            <li><a href="competences.html" class="active">Competences</a></li>
+            <li><a href="projects.html">Projets</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="background bg-competences"></div>
+
+    <div class="main-container">
+        <div class="page-title">
+            <div class="subtitle">Expertises & Savoir-Faire</div>
+            <div class="divider"></div>
+            <h1>Mes Competences</h1>
+        </div>
+
+        <!-- SLIDER FRONTEND -->
+        <div class="slider-section no-bg">
+            <div class="section-header">
+                <span class="section-tag">Interface</span>
+                <h2 class="section-title">Developpement Frontend</h2>
+            </div>
+            <div class="slider-container">
+                <button class="slider-btn prev" onclick="slidePrev('frontend')">
+                    <svg viewBox="0 0 24 24" fill="#fff"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg>
+                </button>
+                <div class="slider-track" id="slider-frontend"></div>
+                <button class="slider-btn next" onclick="slideNext('frontend')">
+                    <svg viewBox="0 0 24 24" fill="#fff"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- SLIDER BACKEND -->
+        <div class="slider-section no-bg">
+            <div class="section-header">
+                <span class="section-tag">Serveur</span>
+                <h2 class="section-title">Backend & Bases de Donnees</h2>
+            </div>
+            <div class="slider-container">
+                <button class="slider-btn prev" onclick="slidePrev('backend')">
+                    <svg viewBox="0 0 24 24" fill="#fff"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg>
+                </button>
+                <div class="slider-track" id="slider-backend"></div>
+                <button class="slider-btn next" onclick="slideNext('backend')">
+                    <svg viewBox="0 0 24 24" fill="#fff"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- SLIDER MOBILE -->
+        <div class="slider-section no-bg">
+            <div class="section-header">
+                <span class="section-tag">Mobile</span>
+                <h2 class="section-title">Developpement Mobile</h2>
+            </div>
+            <div class="slider-container">
+                <button class="slider-btn prev" onclick="slidePrev('mobile')">
+                    <svg viewBox="0 0 24 24" fill="#fff"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg>
+                </button>
+                <div class="slider-track" id="slider-mobile"></div>
+                <button class="slider-btn next" onclick="slideNext('mobile')">
+                    <svg viewBox="0 0 24 24" fill="#fff"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- SLIDER AI -->
+        <div class="slider-section no-bg">
+            <div class="section-header">
+                <span class="section-tag">Intelligence</span>
+                <h2 class="section-title">Intelligence Artificielle</h2>
+            </div>
+            <div class="slider-container">
+                <button class="slider-btn prev" onclick="slidePrev('ai')">
+                    <svg viewBox="0 0 24 24" fill="#fff"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg>
+                </button>
+                <div class="slider-track" id="slider-ai"></div>
+                <button class="slider-btn next" onclick="slideNext('ai')">
+                    <svg viewBox="0 0 24 24" fill="#fff"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- SLIDER TOOLS -->
+        <div class="slider-section no-bg">
+            <div class="section-header">
+                <span class="section-tag">Outils</span>
+                <h2 class="section-title">Outils & Deploiement</h2>
+            </div>
+            <div class="slider-container">
+                <button class="slider-btn prev" onclick="slidePrev('tools')">
+                    <svg viewBox="0 0 24 24" fill="#fff"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg>
+                </button>
+                <div class="slider-track" id="slider-tools"></div>
+                <button class="slider-btn next" onclick="slideNext('tools')">
+                    <svg viewBox="0 0 24 24" fill="#fff"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- SLIDER SUPPORT -->
+        <div class="slider-section no-bg">
+            <div class="section-header">
+                <span class="section-tag">Maintenance</span>
+                <h2 class="section-title">Support IT</h2>
+            </div>
+            <div class="slider-container">
+                <button class="slider-btn prev" onclick="slidePrev('support')">
+                    <svg viewBox="0 0 24 24" fill="#fff"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg>
+                </button>
+                <div class="slider-track" id="slider-support"></div>
+                <button class="slider-btn next" onclick="slideNext('support')">
+                    <svg viewBox="0 0 24 24" fill="#fff"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div class="scroll-to-top" id="scrollTopBtn">
+        <svg viewBox="0 0 24 24" fill="#fff"><path d="M7.41 15.41L12 10.83l4.59 4.58L18 14l-6-6-6 6z"/></svg>
+    </div>
+
+    <script src="js/competences.js"></script>
+</body>
+</html>

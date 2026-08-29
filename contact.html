@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Yann Jordy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/projects.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">YJ.</div>
+        <button class="hamburger" id="hamburger">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="apropos.html">A propos</a></li>
+            <li><a href="competences.html">Competences</a></li>
+            <li><a href="projects.html">Projets</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="background bg-contact"></div>
+
+    <div class="main-container">
+        <div class="page-title">
+            <div class="subtitle">Contact</div>
+            <div class="divider"></div>
+            <h1>Me contacter</h1>
+        </div>
+
+        <div class="contact-grid">
+            <div class="contact-form glass-card" id="contactFormCard">
+                <form id="contactForm">
+                    <div class="form-group" data-field="name">
+                        <label for="name">Nom complet</label>
+                        <input type="text" id="name" placeholder="Votre nom" required>
+                        <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                    </div>
+                    <div class="form-group" data-field="email">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" placeholder="Votre email" required>
+                        <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                    </div>
+                    <div class="form-group" data-field="subject">
+                        <label for="subject">Sujet</label>
+                        <input type="text" id="subject" placeholder="Sujet du message" required>
+                        <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                    </div>
+                    <div class="form-group" data-field="message">
+                        <label for="message">Message</label>
+                        <textarea id="message" rows="5" placeholder="Votre message..." required></textarea>
+                        <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                    </div>
+                    <button type="submit" class="submit-btn glass-btn" id="submitBtn">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                        Envoyer
+                    </button>
+                </form>
+            </div>
+
+            <div class="contact-info">
+                <div class="info-card glass-card">
+                    <div class="info-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+                    </div>
+                    <h4>Telephone</h4>
+                    <p>+237 698 111 771</p>
+                </div>
+
+                <div class="info-card glass-card">
+                    <div class="info-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                    </div>
+                    <h4>Email</h4>
+                    <p><a href="mailto:jordyguemeveyann@gmail.com" style="color: var(--primary); text-decoration: none;">jordyguemeveyann@gmail.com</a></p>
+                </div>
+
+                <div class="info-card glass-card">
+                    <div class="info-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                    </div>
+                    <h4>Localisation</h4>
+                    <p>Douala, Ndog-Bong, Cameroun</p>
+                </div>
+
+                <div class="info-card glass-card">
+                    <div class="info-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                    </div>
+                    <h4>LinkedIn</h4>
+                    <p><a href="https://linkedin.com/in/jordy-guemeve-yann-42578a338" target="_blank" style="color: var(--primary); text-decoration: none;">jordy-guemeve-yann</a></p>
+                </div>
+
+                <div class="info-card glass-card">
+                    <div class="info-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+                    </div>
+                    <h4>GitHub</h4>
+                    <p><a href="https://github.com/yannjordy" target="_blank" style="color: var(--primary); text-decoration: none;">github.com/yannjordy</a></p>
+                </div>
+
+                <div class="info-card glass-card">
+                    <div class="info-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+                    </div>
+                    <h4>Portfolio</h4>
+                    <p><a href="https://kitio-yann-port-folio.vercel.app" target="_blank" style="color: var(--primary); text-decoration: none;">kitio-yann-port-folio.vercel.app</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="scroll-to-top" id="scrollTopBtn">
+        <svg viewBox="0 0 24 24" fill="#fff"><path d="M7.41 15.41L12 10.83l4.59 4.58L18 14l-6-6-6 6z"/></svg>
+    </div>
+
+    <div class="success-overlay" id="successOverlay">
+        <div class="success-content">
+            <div class="success-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <h2>On va vous recontacter</h2>
+            <p>Votre message a bien ete envoye. Merci !</p>
+            <button class="success-close" id="successClose">Fermer</button>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script>
+    (function() {
+        const fields = document.querySelectorAll('.form-group');
+        const form = document.getElementById('contactForm');
+        const formCard = document.getElementById('contactFormCard');
+        const successOverlay = document.getElementById('successOverlay');
+        const successClose = document.getElementById('successClose');
+        const submitBtn = document.getElementById('submitBtn');
+
+        fields.forEach(group => {
+            const input = group.querySelector('input, textarea');
+            if (!input) return;
+
+            input.addEventListener('input', () => {
+                if (input.value.trim().length > 0 && !group.classList.contains('filled')) {
+                    group.classList.add('filled', 'fill-anim');
+                    setTimeout(() => group.classList.remove('fill-anim'), 400);
+                } else if (input.value.trim().length === 0) {
+                    group.classList.remove('filled', 'fill-anim');
+                }
+            });
+        });
+
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            let allFilled = true;
+            fields.forEach(g => {
+                const inp = g.querySelector('input, textarea');
+                if (!inp || inp.value.trim().length === 0) allFilled = false;
+            });
+            if (!allFilled) return;
+
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg> Envoi...';
+
+            setTimeout(() => {
+                formCard.classList.add('rolling');
+
+                createExplosion();
+                createRingBurst();
+
+                setTimeout(() => {
+                    successOverlay.classList.add('visible');
+                }, 700);
+
+                setTimeout(() => {
+                    formCard.classList.remove('rolling');
+                    form.reset();
+                    fields.forEach(g => g.classList.remove('filled', 'fill-anim'));
+                    submitBtn.disabled = false;
+                    submitBtn.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg> Envoyer';
+                }, 1500);
+            }, 500);
+        });
+
+        successClose.addEventListener('click', () => {
+            successOverlay.classList.remove('visible');
+        });
+
+        function createExplosion() {
+            const container = document.createElement('div');
+            container.className = 'explosion-container';
+            document.body.appendChild(container);
+
+            const colors = ['#6c63ff', '#ff6584', '#43e97b', '#fff', '#ffd700', '#ff6b6b'];
+            const count = 40;
+
+            for (let i = 0; i < count; i++) {
+                const p = document.createElement('div');
+                p.className = 'explosion-particle';
+                const angle = (Math.PI * 2 * i) / count;
+                const dist = 80 + Math.random() * 180;
+                const tx = Math.cos(angle) * dist;
+                const ty = Math.sin(angle) * dist;
+                const rot = Math.random() * 720 - 360;
+                const size = 4 + Math.random() * 8;
+
+                p.style.cssText = `
+                    --tx: ${tx}px;
+                    --ty: ${ty}px;
+                    --rot: ${rot}deg;
+                    width: ${size}px;
+                    height: ${size}px;
+                    background: ${colors[i % colors.length]};
+                    animation-delay: ${Math.random() * 0.15}s;
+                    animation-duration: ${0.6 + Math.random() * 0.5}s;
+                `;
+                container.appendChild(p);
+            }
+
+            setTimeout(() => container.remove(), 1500);
+        }
+
+        function createRingBurst() {
+            const ring = document.createElement('div');
+            ring.className = 'ring-burst';
+            document.body.appendChild(ring);
+            setTimeout(() => ring.remove(), 900);
+        }
+    })();
+    </script>
+</body>
+</html>
