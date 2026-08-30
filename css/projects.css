@@ -1360,6 +1360,12 @@ img, video {
     stroke: var(--primary);
 }
 
+.info-card a,
+.info-card {
+    text-decoration: none;
+    color: #fff;
+}
+
 .info-card h4 {
     font-size: 0.9rem;
     margin-bottom: 4px;
@@ -1371,8 +1377,21 @@ img, video {
     word-break: break-all;
 }
 
-.info-card a {
-    word-break: break-all;
+.info-text {
+    flex: 1;
+}
+
+.info-arrow {
+    width: 18px;
+    height: 18px;
+    color: rgba(255,255,255,0.2);
+    flex-shrink: 0;
+    transition: 0.3s;
+}
+
+.info-card:hover .info-arrow {
+    color: var(--primary);
+    transform: translateX(4px);
 }
 
 /* SCROLL TO TOP */
