@@ -1591,69 +1591,129 @@ img, video {
 
     /* SLIDER SECTIONS */
     .slider-section {
-        padding: 24px 16px;
-        margin-bottom: 30px;
-        border-radius: 20px;
+        padding: 18px 12px;
+        margin-bottom: 24px;
+        border-radius: 16px;
     }
 
     .section-header {
-        margin-bottom: 20px;
+        margin-bottom: 16px;
+    }
+
+    .section-tag {
+        font-size: 0.65rem;
+        padding: 4px 12px;
     }
 
     .section-title {
-        font-size: 1.15rem;
+        font-size: 1.05rem;
     }
 
     .slider-container {
-        gap: 8px;
+        gap: 6px;
     }
 
     .slider-btn {
-        width: 38px;
-        height: 38px;
+        width: 32px;
+        height: 32px;
     }
 
     .slider-btn svg {
-        width: 20px;
-        height: 20px;
+        width: 18px;
+        height: 18px;
     }
 
     .slider-track {
-        gap: 12px;
-        padding: 16px 0;
+        gap: 10px;
+        padding: 12px 0;
     }
 
     /* CARDS */
     .project-card {
-        min-width: 280px;
-        max-width: 300px;
-        border-radius: 16px;
+        min-width: 240px;
+        max-width: 260px;
+        border-radius: 14px;
     }
 
     .card-preview {
-        height: 160px;
+        height: 130px;
+    }
+
+    .card-preview iframe {
+        width: 250%;
+        height: 500%;
+        transform: scale(0.4);
+    }
+
+    .card-preview .no-preview svg {
+        width: 30px;
+        height: 30px;
     }
 
     .card-body {
-        padding: 16px;
+        padding: 14px;
     }
 
     .card-title {
-        font-size: 0.95rem;
+        font-size: 0.85rem;
+        gap: 6px;
+    }
+
+    .card-title svg {
+        width: 14px;
+        height: 14px;
     }
 
     .card-desc {
-        font-size: 0.75rem;
-        min-height: 36px;
+        font-size: 0.7rem;
+        min-height: 30px;
+        line-height: 1.4;
+        margin-bottom: 10px;
+    }
+
+    .card-tags {
+        gap: 4px;
+        margin-bottom: 10px;
+    }
+
+    .tag {
+        font-size: 0.6rem;
+        padding: 3px 7px;
+        gap: 3px;
+    }
+
+    .tag svg {
+        width: 10px;
+        height: 10px;
     }
 
     .card-actions {
-        gap: 8px;
+        gap: 6px;
     }
 
     .btn-action {
-        padding: 9px 10px;
-        font-size: 0.7rem;
+        padding: 8px 8px;
+        font-size: 0.65rem;
+        gap: 4px;
+        border-radius: 10px;
+    }
+
+    .btn-action svg {
+        width: 13px;
+        height: 13px;
+    }
+
+    .skill-level {
+        margin-top: 10px;
+        padding-top: 10px;
+    }
+
+    .level-label {
+        font-size: 0.65rem;
+    }
+
+    .level-bar {
+        height: 4px;
     }
 
     /* ABOUT */
@@ -1850,56 +1910,55 @@ img, video {
     }
 
     .slider-section {
-        padding: 20px 12px;
-        border-radius: 16px;
-    }
-
-    .section-tag {
-        font-size: 0.65rem;
-        padding: 5px 12px;
-    }
-
-    .section-title {
-        font-size: 1.05rem;
-    }
-
-    .slider-btn {
-        width: 34px;
-        height: 34px;
-    }
-
-    .slider-btn svg {
-        width: 18px;
-        height: 18px;
-    }
-
-    .project-card {
-        min-width: 260px;
-        max-width: 280px;
+        padding: 14px 10px;
         border-radius: 14px;
     }
 
+    .section-tag {
+        font-size: 0.6rem;
+        padding: 3px 10px;
+    }
+
+    .section-title {
+        font-size: 0.95rem;
+    }
+
+    .slider-btn {
+        width: 28px;
+        height: 28px;
+    }
+
+    .slider-btn svg {
+        width: 16px;
+        height: 16px;
+    }
+
+    .project-card {
+        min-width: 220px;
+        max-width: 240px;
+        border-radius: 12px;
+    }
+
     .card-preview {
-        height: 140px;
+        height: 110px;
     }
 
     .card-body {
-        padding: 14px;
+        padding: 12px;
     }
 
     .card-title {
-        font-size: 0.9rem;
+        font-size: 0.8rem;
     }
 
     .tag {
-        font-size: 0.6rem;
-        padding: 3px 8px;
+        font-size: 0.55rem;
+        padding: 2px 6px;
     }
 
     .btn-action {
-        padding: 8px 8px;
-        font-size: 0.65rem;
-        gap: 4px;
+        padding: 7px 7px;
+        font-size: 0.6rem;
     }
 
     .btn-action svg {
@@ -2002,17 +2061,17 @@ img, video {
     }
 
     .project-card {
-        min-width: 240px;
-        max-width: 260px;
+        min-width: 200px;
+        max-width: 220px;
     }
 
     .card-tags {
-        gap: 4px;
+        gap: 3px;
     }
 
     .tag {
-        font-size: 0.55rem;
-        padding: 2px 6px;
+        font-size: 0.5rem;
+        padding: 2px 5px;
     }
 }
 
